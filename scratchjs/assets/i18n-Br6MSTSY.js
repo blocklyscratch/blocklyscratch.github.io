@@ -1,4 +1,4 @@
-import{d as a}from"./index-CMoI2hcd.js";import{c as t}from"./vue-i18n.runtime-kpJSklp9.js";const i={support:"Support",paypal:{top:"Like ScratchJS? Support me via PayPal",coffee:"Have a cup of coffee",bottom:"Will be used for website/server maintenance, program development, and content updates. Thank you!"},hotkeys:{desc:"⚡️Hotkey list",onOffBackpack:"Show/hide backpack",nextInputPoint:"Next input point",copyBlocks:"Copy blocks",pasteCopied:"Paste the copied",sendToBackpack:"Send to backpack",enterOrClick:'Press "enter" or click'},google:{login:"Sign in with Google",login_ok:"Sign in successful",login_fail:"Sign in failed"},username:"Username",password:"password",repassword:"Type password again",login:"Login",loginFailed:"Login failed",register:"Register",logout:"Logout",ascending:"ascending",descending:"descending",internet:{toAll:"all users",toHost:"the host",syncClient:{always:"always",bigger:"if myNumber bigger",equal:"if myNumber equal",smaller:"if myNumber smaller"}},tween:{ease:{Linear:"Linear",Power2:"Natural",Sine:"Smooth",Expo:"Explosive",Back:"Over-pulling back",Elastic:"Spring",Bounce:"Bounce"}},blendMode:{NORMAL:"Normal",ADD:"Add",MULTIPLY:"Multiply",SCREEN:"Screen",ERASE:"Erase"},myself:"myself",copy:"Copy",export:"Export",delete:"Delete",confirm:"Confirm",add:"Add",cancel:"Cancel",save:"Save",edit:"Edit",settings:"Settings",reacquire:"Reacquire",useMeta:{metaTitle:"ScratchJS Coding Platform",metaDescription:"Create, share, and learn through interactive projects on our scratch-like platform."},Multiplayer:"Multiplayer",Host:"Host",Client:"Client",disconnect:"disconnect",project:{newProject:"New Project",newProjectDesc:"Replace the current project?",identifyID:"Program ID",clearAll:"Clear All",saveToStore:"Save to local temporary records project",load:"Load local temporary storage projects",loadFromStore:"Read local temporary storage projects",loadFromAutoStore:"Read local automatic temporary storage projects",notExecute:"Cannot be executed directly"},variables:"Variables",multiTouch:{ID:"Simulation Multi-touch ID",touchPointers:"Touch Points",selectSource:"Press alt-I to select input source"},total:"Total","mouse-pointer":"mouse",tooltip:{none:"None",bounds:"bounds",up:"Up, Static",down:"Down, Static",left:"Left, Static",right:"Right, Static"},blockly:{addSprite:"Add Sprite",addCanvas:"Add Canvas",addTilemap:"Add Tilemap",cloneEffect:"Clone effect",Motion:"Motion",Looks:"Looks",Sound:"Sound",Events:"Events",Control:"Control",Loops:"Loop",Sensing:"Sensing",Operators:"Operators",Text:"Text",displayText:"📝Display text",tweens:"☄️Smooth",canvas:"🎨Canvas",canvasSprite:"Sprite🎨Canvas",container:"📦Container",input:"⌨️Input",inputEnter:"Enter ...",file:"💾File",user:"👤User",Lists:"Lists",camera:"📷️Camera",Variables:"Variables",Functions:"Functions",Physics:"Physics",tilemap:"🧱tilemap",More:"More",Multiplayer:"🌐 Multiplayer",Networking:"🌐 Networking",raycaster:"🎯raycaster",scenePointer:"👇️multi-touch",CloneEffect:"❇️Clone effect",Pen:"Pen",sameAsMenu:"Same as menu",init_goToXY:"go to x: %1 y: %2",set_total_multiTouch:"multi-touch, total %1",motion_changeX:"glide %1 ms change x: %2",motion_changeY:"glide %1 ms change y: %2",motion_goToX:"glide %1 ms to x: %2",motion_goToY:"glide %1 ms to y: %2",motion_goToXY:"glide %1 ms to x: %2 y: %3",motion_move_steps:"glide %1 ms move %2 steps",motion_change_x_by:"change x by %1",motion_change_y_by:"change y by %1",motion_x_position:"x position",motion_y_position:"y position",mouse_x_position:"mouse x",mouse_y_position:"mouse y",isMouse_pressDown:"mouse pressed?",is_visible:"%1 visible?",motion_direction:"direction",motion_trun_degrees:"turn %1 degrees",motion_pointindirection:"point in direction: %1",tween_stop_glide:"stop 'smoothly' action",tween_wait_done:"wait until 'smoothly'",tweenease:"'smoothly' mode %1",motion_tween:`animation
+import{d as a}from"./index-C0rWk4Ac.js";import{c as t}from"./vue-i18n.runtime-B8e4ChQN.js";const i={support:"Support",paypal:{top:"Like ScratchJS? Support me via PayPal",coffee:"Have a cup of coffee",bottom:"Will be used for website/server maintenance, program development, and content updates. Thank you!"},hotkeys:{desc:"⚡️Hotkey list",onOffBackpack:"Show/hide backpack",nextInputPoint:"Next input point",copyBlocks:"Copy blocks",pasteCopied:"Paste the copied",sendToBackpack:"Send to backpack",enterOrClick:'Press "enter" or click'},google:{login:"Sign in with Google",login_ok:"Sign in successful",login_fail:"Sign in failed"},username:"Username",password:"password",repassword:"Type password again",login:"Login",loginFailed:"Login failed",register:"Register",logout:"Logout",ascending:"ascending",descending:"descending",internet:{toAll:"all users",toHost:"the host",syncClient:{always:"always",bigger:"if myNumber bigger",equal:"if myNumber equal",smaller:"if myNumber smaller"}},tween:{ease:{Linear:"Linear",Power2:"Natural",Sine:"Smooth",Expo:"Explosive",Back:"Over-pulling back",Elastic:"Spring",Bounce:"Bounce"}},blendMode:{NORMAL:"Normal",ADD:"Add",MULTIPLY:"Multiply",SCREEN:"Screen",ERASE:"Erase"},myself:"myself",copy:"Copy",export:"Export",delete:"Delete",confirm:"Confirm",add:"Add",cancel:"Cancel",save:"Save",edit:"Edit",settings:"Settings",reacquire:"Reacquire",useMeta:{metaTitle:"ScratchJS Coding Platform",metaDescription:"Create, share, and learn through interactive projects on our scratch-like platform."},Multiplayer:"Multiplayer",Host:"Host",Client:"Client",disconnect:"disconnect",project:{newProject:"New Project",newProjectDesc:"Replace the current project?",identifyID:"Program ID",clearAll:"Clear All",saveToStore:"Save to local temporary records project",load:"Load local temporary storage projects",loadFromStore:"Read local temporary storage projects",loadFromAutoStore:"Read local automatic temporary storage projects",notExecute:"Cannot be executed directly"},variables:"Variables",multiTouch:{ID:"Simulation Multi-touch ID",touchPointers:"Touch Points",selectSource:"Press alt-I to select input source"},total:"Total","mouse-pointer":"mouse",tooltip:{none:"None",bounds:"bounds",up:"Up, Static",down:"Down, Static",left:"Left, Static",right:"Right, Static"},blockly:{addSprite:"Add Sprite",addCanvas:"Add Canvas",addTilemap:"Add Tilemap",cloneEffect:"Clone effect",Motion:"Motion",Looks:"Looks",Sound:"Sound",Events:"Events",Control:"Control",Loops:"Loop",Sensing:"Sensing",Operators:"Operators",Text:"Text",displayText:"📝Display text",tweens:"☄️Smooth",canvas:"🎨Canvas",canvasSprite:"Sprite🎨Canvas",container:"📦Container",input:"⌨️Input",inputEnter:"Enter ...",file:"💾File",user:"👤User",Lists:"Lists",camera:"📷️Camera",Variables:"Variables",Functions:"Functions",Physics:"Physics",tilemap:"🧱tilemap",More:"More",Multiplayer:"🌐 Multiplayer",Networking:"🌐 Networking",raycaster:"🎯raycaster",scenePointer:"👇️multi-touch",CloneEffect:"❇️Clone effect",Pen:"Pen",sameAsMenu:"Same as menu",init_goToXY:"go to x: %1 y: %2",set_total_multiTouch:"multi-touch, total %1",motion_changeX:"glide %1 ms change x: %2",motion_changeY:"glide %1 ms change y: %2",motion_goToX:"glide %1 ms to x: %2",motion_goToY:"glide %1 ms to y: %2",motion_goToXY:"glide %1 ms to x: %2 y: %3",motion_move_steps:"glide %1 ms move %2 steps",motion_change_x_by:"change x by %1",motion_change_y_by:"change y by %1",motion_x_position:"x position",motion_y_position:"y position",mouse_x_position:"mouse x",mouse_y_position:"mouse y",isMouse_pressDown:"mouse pressed?",is_visible:"%1 visible?",motion_direction:"direction",motion_trun_degrees:"turn %1 degrees",motion_pointindirection:"point in direction: %1",tween_stop_glide:"stop 'smoothly' action",tween_wait_done:"wait until 'smoothly'",tweenease:"'smoothly' mode %1",motion_tween:`animation
 duration%1 delay%2
 smoothly mode%3
 yoyo%4 repeat%5
@@ -24,7 +24,7 @@ add targets%4`,container_visible:"📦ID %1 visible %2",container_remove:"📦ID
       color The shadow color.
       blur The shadow blur radius.
       shadowStroke Whether to stroke the shadow.
-      shadowFill Whether to fill the shado`,Looks_say_setFontFamily:"🗨️ font family %1",event_i_onLine_master:"🌐⏰️ when online as Host",event_i_onLine_slave:"🌐⏰️ when online as Client",event_i_receive:"🌐⏰️ when data receive",event_i_error:"🌐⏰️ when error occurs",control_i_send:"🌐 broadcast to room %1 send%2",control_i_sendJSON:"🌐 broadcast to room%1 action%2 name%3 send data%4",control_i_sendJSON_tip:`Sends data. The data must be an array of objects,
+      shadowFill Whether to fill the shado`,Looks_say_setFontFamily:"🗨️ font family %1",event_i_onLine_master:"🌐⏰️ when online as Host",event_i_onLine_slave:"🌐⏰️ when online as Client",event_i_receive:"🌐⏰️ when data receive",event_i_error:"🌐⏰️ when error occurs",control_i_send:"🌐 broadcast to room %1 send%2",control_i_sendJSON:"🌐 broadcast to room %1 action %2 name %3 send JSON object/array %4",control_i_sendJSON_tip:`Sends data. The data must be an array of objects,
 e.g.,
     [
       ｛'id':1｝
@@ -35,7 +35,7 @@ e.g.,
       'data': ｛'id':1｝
     ｝`,control_i_send_server:"🌐 send to room host %1 send%2",control_i_join_room:"🌐 join room%1",control_i_leave_room:"🌐 leave room%1",event_i_offLine:"🌐⏰️ when offline",i_record_sprites:"🌐🔖 record %1 option %2",i_record_broadcast:"🌐🔖 Host, broadcast to room %1 action%2 record %3",i_record_receive:`🌐🔖 Client,if action is %1
  sync %2 when record received`,i_send_event:`🌐 in room %1, send to %2
-🔔 broadcast %3 to %4`,i_send_to_Event:`🌐 in room %1
+🔔 broadcast %3 to %4 send data%5`,i_send_to_Event:`🌐 in room %1
 🔔 send %2 to %3
 local delay %4`,event_whenkeypressed:"⏰️ when %1 key pressed",event_whenkeyUp:"⏰️ when %1 key released",event_whenThisSpriteClicked:"⏰️ When this sprite clicked",event_scenePointer:"👇️⏰️ When Multi-touch input",event_scenePointerDown:"👇️⏰️ When Multi-touch down",event_scenePointerMove:"👇️⏰️ When Multi-touch move",event_scenePointerMove_shape:"👇️ multi-touch: shape %1",event_scenePointerUp:"👇️⏰️ When Multi-touch up",event_scenePointerDown_tip:`
 "_pointerID": Pointer ID
@@ -223,7 +223,7 @@ adicionar alvos %4`,container_visible:"📦ID %1 visível %2",container_remove:"
       color A cor da sombra.
       blur O raio de desfoque da sombra.
       shadowStroke Se deve aplicar contorno à sombra.
-      shadowFill Se deve preencher a sombra`,Looks_say_setFontFamily:"🗨️ fonte %1",event_i_onLine_master:"🌐⏰ quando estiver online como Principal",event_i_onLine_slave:"🌐⏰ quando estiver online como Secundário",event_i_receive:"🌐⏰ quando dados forem recebidos",event_i_error:"🌐⏰ quando ocorrer um erro",control_i_send:"🌐 transmitir para a sala %1 enviar %2",control_i_sendJSON:"🌐 transmitir para a sala %1 ação %2 nome %3 enviar dados %4",control_i_sendJSON_tip:`Envia dados. Os dados devem ser um array de objetos,
+      shadowFill Se deve preencher a sombra`,Looks_say_setFontFamily:"🗨️ fonte %1",event_i_onLine_master:"🌐⏰ quando estiver online como Principal",event_i_onLine_slave:"🌐⏰ quando estiver online como Secundário",event_i_receive:"🌐⏰ quando dados forem recebidos",event_i_error:"🌐⏰ quando ocorrer um erro",control_i_send:"🌐 transmitir para a sala %1 enviar %2",control_i_sendJSON:"🌐 transmitir para a sala %1 ação %2 nome %3 enviar objeto/array JSON %4",control_i_sendJSON_tip:`Envia dados. Os dados devem ser um array de objetos,
 por exemplo:
     [
       ｛'id':1｝
@@ -234,7 +234,7 @@ por exemplo:
       'data': ｛'id':1｝
     ｝`,control_i_send_server:"🌐 enviar para o principal da sala %1 enviar %2",control_i_join_room:"🌐 entrar na sala%1",control_i_leave_room:"🌐 sair da sala%1",event_i_offLine:"🌐⏰ quando estiver offline",i_record_sprites:"🌐🔖 registrar %1 opção %2",i_record_broadcast:"🌐🔖 Host, transmitir para a sala %1 ação %2 registro %3",i_record_receive:`🌐🔖 Cliente, se a ação for %1
  sincronizar %2 ao receber registro`,i_send_event:`🌐 na sala %1, enviar para %2
-🔔 transmitir %3 para %4`,i_send_to_Event:`🌐 na sala %1
+🔔 transmitir %3 para %4 enviar dados %5`,i_send_to_Event:`🌐 na sala %1
 🔔 envie %2 para %3
 atraso local %4`,event_whenkeypressed:"⏰️ quando a tecla %1 for pressionada",event_whenkeyUp:"⏰️ quando a tecla %1 for solta",event_whenThisSpriteClicked:"⏰️ Quando este ator for clicado",event_scenePointer:"👇️⏰️ Quando houver entrada Multi-toque",event_scenePointerDown:"👇️⏰️ Quando o Multi-toque pressionar",event_scenePointerMove:"👇️⏰️ Quando o Multi-toque mover",event_scenePointerMove_shape:"👇️ Multi-toque: forma %1",event_scenePointerUp:"👇️⏰️ Quando o Multi-toque soltar",event_scenePointerDown_tip:`
 "_pointerID": ID do Toque
@@ -421,7 +421,7 @@ adicionar alvos %4`,container_visible:"📦ID %1 visível %2",container_remove:"
       color A cor da sombra.
       blur O raio de desfoque da sombra.
       shadowStroke Se deve aplicar contorno à sombra.
-      shadowFill Se deve preencher a sombra`,Looks_say_setFontFamily:"🗨️ fonte %1",event_i_onLine_master:"🌐⏰ quando online como Principal",event_i_onLine_slave:"🌐⏰ quando online como Secundário",event_i_receive:"🌐⏰ quando receber dados",event_i_error:"🌐⏰ quando ocorrer um erro",control_i_send:"🌐 transmitir para a sala %1 enviar %2",control_i_sendJSON:"🌐 transmitir para a sala %1 ação %2 nome %3 enviar dados %4",control_i_sendJSON_tip:`Envia dados. Os dados devem ser uma matriz de objetos,
+      shadowFill Se deve preencher a sombra`,Looks_say_setFontFamily:"🗨️ fonte %1",event_i_onLine_master:"🌐⏰ quando online como Principal",event_i_onLine_slave:"🌐⏰ quando online como Secundário",event_i_receive:"🌐⏰ quando receber dados",event_i_error:"🌐⏰ quando ocorrer um erro",control_i_send:"🌐 transmitir para a sala %1 enviar %2",control_i_sendJSON:"🌐 difundir para a sala %1 ação %2 nome %3 enviar objeto/array JSON %4",control_i_sendJSON_tip:`Envia dados. Os dados devem ser uma matriz de objetos,
 por exemplo:
     [
       ｛'id':1｝
@@ -432,7 +432,7 @@ por exemplo:
       'data': ｛'id':1｝
     ｝`,control_i_send_server:"🌐 enviar para o principal da sala %1 enviar %2",control_i_join_room:"🌐 entrar na sala%1",control_i_leave_room:"🌐 sair da sala%1",event_i_offLine:"🌐⏰ quando estiver offline",i_record_sprites:"🌐🔖 registar %1 opção %2",i_record_broadcast:"🌐🔖 Anfitrião, transmitir para a sala %1 ação %2 registo %3",i_record_receive:`🌐🔖 Cliente, se a ação for %1
  sincronizar %2 ao receber registo`,i_send_event:`🌐 na sala %1, enviar para %2
-🔔 transmitir %3 para %4`,i_send_to_Event:`🌐 na sala %1
+🔔 difundir %3 para %4 enviar dados %5`,i_send_to_Event:`🌐 na sala %1
 🔔 enviar %2 para %3
 atraso local %4`,event_whenkeypressed:"⏰️ quando a tecla %1 for premida",event_whenkeyUp:"⏰️ quando a tecla %1 for solta",event_whenThisSpriteClicked:"⏰️ Quando este traje for clicado",event_scenePointer:"👇️⏰️ Quando houver entrada Multi-toque",event_scenePointerDown:"👇️⏰️ Quando o Multi-toque pressionar",event_scenePointerMove:"👇️⏰️ Quando o Multi-toque mover",event_scenePointerMove_shape:"👇️ Multi-toque: forma %1",event_scenePointerUp:"👇️⏰️ Quando o Multi-toque soltar",event_scenePointerDown_tip:`
 "_pointerID": ID do Toque
@@ -618,7 +618,7 @@ y 垂直陰影偏移量。
 color 陰影顏色。
 blur 陰影模糊半徑。
 shadowStroke 是否描邊陰影。
-shadowFill 是否填滿陰影。 `,Looks_say_setFontFamily:"🗨️ 說-字體系列 %1",event_i_onLine_master:"🌐⏰ 當做為主機連線時",event_i_onLine_slave:"🌐⏰ 當做為子機連線時",event_i_receive:"🌐⏰ 當收到資料時",event_i_error:"🌐⏰ 當發生錯誤時",control_i_send:"🌐 廣播至房間 %1 發送 %2",control_i_sendJSON:"🌐 廣播至房間 %1 動作 %2 名稱 %3 發送 資料 %4",control_i_sendJSON_tip:`傳送資料。資料必須為物件陣列，
+shadowFill 是否填滿陰影。 `,Looks_say_setFontFamily:"🗨️ 說-字體系列 %1",event_i_onLine_master:"🌐⏰ 當做為主機連線時",event_i_onLine_slave:"🌐⏰ 當做為子機連線時",event_i_receive:"🌐⏰ 當收到資料時",event_i_error:"🌐⏰ 當發生錯誤時",control_i_send:"🌐 廣播至房間 %1 發送 %2",control_i_sendJSON:"🌐 廣播至房間 %1 動作 %2 名稱 %3 傳送 JSON 物件或陣列 %4",control_i_sendJSON_tip:`傳送資料。資料必須為物件陣列，
 例如：
     [
       ｛'id':1｝
@@ -628,8 +628,8 @@ shadowFill 是否填滿陰影。 `,Looks_say_setFontFamily:"🗨️ 說-字體�
     ｛
       'data': ｛'id':1｝
     ｝`,control_i_send_server:"🌐 發送至房間主機 %1 發送 %2",control_i_join_room:"🌐 加入房間%1",control_i_leave_room:"🌐 離開房間%1",event_i_offLine:"🌐⏰ 當斷線時",i_record_sprites:"🌐🔖 紀錄 %1 選項 %2",i_record_broadcast:"🌐🔖 主機，向房間 %1 廣播動作 %2 紀錄 %3",i_record_receive:`🌐🔖 子機，當收到紀錄且動作為 %1 時
- 同步 %2`,i_send_event:`🌐 在房間 %1 傳送給 %2
-🔔 廣播 %3 給 %4`,i_send_to_Event:`🌐 在房間 %1
+ 同步 %2`,i_send_event:`🌐 在房間 %1 中，傳送給 %2
+🔔 廣播 %3 至 %4 傳送資料 %5`,i_send_to_Event:`🌐 在房間 %1
 🔔 傳送訊息 %2 給 %3
 本機延遲 %4`,event_whenkeypressed:"⏰️ 當 %1 鍵被按下",event_whenkeyUp:"⏰️ 當 %1 鍵被放開",event_whenThisSpriteClicked:"⏰️ 當角色被點擊",event_scenePointer:"👇️⏰️ 當多點觸控輸入",event_scenePointerDown:"👇️⏰️ 當多點觸控按下",event_scenePointerMove:"👇️⏰️ 當多點觸控移動",event_scenePointerMove_shape:"👇️ 多點觸控: 圖形 %1",event_scenePointerUp:"👇️⏰️ 當多點觸控抬起",event_scenePointerDown_tip:`
 "_pointerID": 觸控 ID
@@ -815,7 +815,7 @@ y 垂直阴影偏移量。
 color 阴影颜色。
 blur 阴影模糊半径。
 shadowStroke 是否描边阴影。
-shadowFill 是否填满阴影。 `,Looks_say_setFontFamily:"🗨️ 说-字体系列 %1",event_i_onLine_master:"🌐⏰ 当作为主机上线时",event_i_onLine_slave:"🌐⏰ 当作为子机上线时",event_i_receive:"🌐⏰ 当收到数据时",event_i_error:"🌐⏰ 当发生错误时",control_i_send:"🌐 广播至房间 %1 发送 %2",control_i_sendJSON:"🌐 广播至房间 %1 动作 %2 名称 %3 发送 数据 %4",control_i_sendJSON_tip:`发送数据。数据必须为对象数组，
+shadowFill 是否填满阴影。 `,Looks_say_setFontFamily:"🗨️ 说-字体系列 %1",event_i_onLine_master:"🌐⏰ 当作为主机上线时",event_i_onLine_slave:"🌐⏰ 当作为子机上线时",event_i_receive:"🌐⏰ 当收到数据时",event_i_error:"🌐⏰ 当发生错误时",control_i_send:"🌐 广播至房间 %1 发送 %2",control_i_sendJSON:"🌐 广播到房间 %1 动作 %2 名称 %3 发送 JSON 对象或数组 %4",control_i_sendJSON_tip:`发送数据。数据必须为对象数组，
 例如：
     [
       ｛'id':1｝
@@ -825,8 +825,8 @@ shadowFill 是否填满阴影。 `,Looks_say_setFontFamily:"🗨️ 说-字体�
     ｛
       'data': ｛'id':1｝
     ｝`,control_i_send_server:"🌐 发送至房间主机 %1 发送 %2",control_i_join_room:"🌐 加入房间%1",control_i_leave_room:"🌐 离开房间%1",event_i_offLine:"🌐⏰ 当离线时",i_record_sprites:"🌐🔖 记录 %1 选项 %2",i_record_broadcast:"🌐🔖 主机，向房间 %1 广播动作 %2 记录 %3",i_record_receive:`🌐🔖 子机，当收到记录且动作为 %1 时
- 同步 %2`,i_send_event:`🌐 在房间 %1 发送给 %2
-🔔 广播 %3 给 %4`,i_send_to_Event:`🌐 在房间 %1
+ 同步 %2`,i_send_event:`🌐 在房间 %1 中，发送给 %2
+🔔 广播 %3 到 %4 发送数据 %5`,i_send_to_Event:`🌐 在房间 %1
 🔔 发送消息 %2 给 %3
 本地延迟 %4`,event_whenkeypressed:"⏰️ 当 %1 键被按下",event_whenkeyUp:"⏰️ 当 %1 键被放开",event_whenThisSpriteClicked:"⏰️ 当角色被点击",event_scenePointer:"👇️⏰️ 当多点触控输入",event_scenePointerDown:"👇️⏰️ 当多点触控按下",event_scenePointerMove:"👇️⏰️ 当多点触控移动",event_scenePointerMove_shape:"👇️ 多点触控: 图形 %1",event_scenePointerUp:"👇️⏰️ 当多点触控抬起",event_scenePointerDown_tip:`
 "_pointerID": 触控 ID
